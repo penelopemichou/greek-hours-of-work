@@ -27,8 +27,8 @@ f_lo, f_hi = map(pct, R["fuel_from_2010"])
 NOTES = {
     "Car fuel": ["Fuel was unusually cheap in 2009.", f"From 2010 the rise is only {f_lo} to {f_hi}."],
     "Bread and cereals": ["Broad group: since 2015, bread alone", "has risen more than this group."],
-    "Rent": ["No rise in the official average. New rents may differ: how old",
-             "and new contracts are sampled is not confirmed."],
+    "Rent": ["No rise in the official average, which follows rents tenants already",
+             "pay. Advertised rents rose far more since 2015 (Antonakakis)."],
 }
 
 text(40, 48, "Four of five everyday costs take more working time in Greece than in 2009", 25, INK, 650)
