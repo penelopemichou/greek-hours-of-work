@@ -1,0 +1,10 @@
+# private working notes
+session-0.md
+
+# raw Eurostat downloads (1_download.py gets them again)
+data/
+
+# system and Python leftovers
+.DS_Store
+__pycache__/
+.claude/
